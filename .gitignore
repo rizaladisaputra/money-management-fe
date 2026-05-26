@@ -1,0 +1,38 @@
+# Gradle
+.gradle/
+build/
+gradle-8.6/
+gradle.zip
+
+# Android local config (contains SDK path — machine-specific)
+local.properties
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Kotlin daemon / incremental build cache
+.kotlin/
+
+# Android build artifacts
+*.apk
+*.aab
+*.aar
+*.ap_
+*.dex
+
+# Signing keys — never commit
+*.jks
+*.keystore
+
+# Captured test output
+captures/
+
+# Java heap dumps
+*.hprof
+
+# OS
+.DS_Store
+Thumbs.db
